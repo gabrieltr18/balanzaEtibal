@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="FBxDemo">
+</Property><Property Name="解决方案文件" Value="E:\PCWORK\C++\FBxDemo\FBxDemo\FBxDemo.sln">
+</Property><Property Name="Date" Value="2018年5月15日">
+</Property><Property Name="Time" Value="10:04:15">
+</Property></Properties><Event ErrorLevel="0" Project="FBxDemo" Source="FBxDemo.vcproj" Description="Converting project file 'E:\PCWORK\C++\FBxDemo\FBxDemo\FBxDemo.vcproj'.">
+</Event><Event ErrorLevel="1" Project="FBxDemo" Source="FBxDemo.vcproj" Description="VCWebServiceProxyGeneratorTool is no longer supported. The tool has been removed from your project settings.">
+</Event><Event ErrorLevel="0" Project="FBxDemo" Source="FBxDemo.vcproj" Description="Done converting to new project file 'E:\PCWORK\C++\FBxDemo\FBxDemo\FBxDemo.vcxproj'.">
+</Event><Event ErrorLevel="3" Project="FBxDemo" Source="FBxDemo.vcproj" Description="Converted">
+</Event></UpgradeLog>
