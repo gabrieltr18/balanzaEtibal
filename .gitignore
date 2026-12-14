@@ -1,0 +1,10 @@
+# Visual Studio user-specific files and build outputs
+.vs/
+Debug/
+Release/
+*.suo
+*.user
+*.aps
+
+# Local assistant upgrade notes
+.github/upgrades/
